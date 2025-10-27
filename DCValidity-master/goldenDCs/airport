@@ -1,0 +1,2 @@
+¬(t0.ident(String) == t1.ident(String))
+¬(t0.iso_country(String) <> t1.iso_country(String) ^ t0.iso_region(String) == t1.iso_region(String))
